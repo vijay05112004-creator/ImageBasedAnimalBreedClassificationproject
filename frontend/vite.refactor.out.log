@@ -1,0 +1,5 @@
+
+> animal-breed-classifier-frontend@1.0.0 dev
+> vite --host 0.0.0.0 --port 5173 --strictPort
+
+Re-optimizing dependencies because lockfile has changed

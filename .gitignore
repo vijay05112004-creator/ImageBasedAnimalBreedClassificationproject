@@ -1,0 +1,26 @@
+# Dataset
+dataset/
+
+# Browser profiles
+.edge-cdp/
+.edge-profile/
+.edge-profile-2/
+
+# Python
+.venv/
+venv/
+backend/.venv/
+backend/.venv311/
+__pycache__/
+
+# Uploads
+backend/uploads/
+uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Environment
+.env
+.vscode/

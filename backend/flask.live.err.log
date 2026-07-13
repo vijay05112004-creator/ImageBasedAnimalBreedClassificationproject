@@ -1,0 +1,272 @@
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\seed.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+ERROR:__main__:Database initialization failed
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: attempt to write a readonly database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\backend\app.py", line 39, in create_app
+    seed_database()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\backend\seed.py", line 174, in seed_database
+    seed_default_users()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\backend\seed.py", line 70, in seed_default_users
+    existing_user = User.query.filter_by(email=item["email"]).first()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2766, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2864, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2372, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\context.py", line 577, in orm_pre_session_exec
+    session._autoflush()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3072, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3061, in _autoflush
+    self.flush()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4352, in flush
+    self._flush(objects)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4487, in _flush
+    with util.safe_reraise():
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4448, in _flush
+    flush_context.execute()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 465, in execute
+    rec.execute(self)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 94, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1234, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1421, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.OperationalError) attempt to write a readonly database
+[SQL: INSERT INTO users (name, email, password_hash, role, aadhaar_number, mobile_number, address, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Demo Administrator', 'admin@test.com', 'scrypt:32768:8:1$g4qDmAasEF06glVU$70e0ee05f9ff9e89ef8fe21f1012b14f471b15aeb8fd93bfc50146701bbe148bb19757a7d5c482f38a41a70ce6ab0f3d4a2bfefeb4e8fe3d37fb52f77ed54a3b', 'admin', None, '9000000101', 'Demo Admin Office', '2026-06-22 12:02:26.103660', '2026-06-22 12:02:26.103660')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+WARNING:__main__:Starting with animal JSON fallback enabled
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\config.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\ml_bridge.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\config.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+ERROR:__main__:Database initialization failed
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: disk I/O error
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\backend\app.py", line 49, in create_app
+    db.create_all()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\flask_sqlalchemy\extension.py", line 900, in create_all
+    self._call_for_binds(bind_key, "create_all")
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\flask_sqlalchemy\extension.py", line 881, in _call_for_binds
+    getattr(metadata, op_name)(bind=engine)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 5930, in create_all
+    bind._run_ddl_visitor(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3270, in _run_ddl_visitor
+    conn._run_ddl_visitor(visitorcallable, element, **kwargs)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2469, in _run_ddl_visitor
+    ).traverse_single(element)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 964, in visit_metadata
+    [t for t in tables if self._can_create_table(t)]
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 964, in <listcomp>
+    [t for t in tables if self._can_create_table(t)]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 929, in _can_create_table
+    return not self.checkfirst or not self.dialect.has_table(
+                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in has_table
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\reflection.py", line 90, in cache
+    return fn(self, con, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 2332, in has_table
+    info = self._get_table_pragma(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 3042, in _get_table_pragma
+    cursor = connection.exec_driver_sql(statement)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1781, in exec_driver_sql
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) disk I/O error
+[SQL: PRAGMA main.table_info("users")]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+WARNING:__main__:Starting with animal JSON fallback enabled
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\config.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+ERROR:__main__:Database initialization failed
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: disk I/O error
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\backend\app.py", line 49, in create_app
+    db.create_all()
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\flask_sqlalchemy\extension.py", line 900, in create_all
+    self._call_for_binds(bind_key, "create_all")
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\flask_sqlalchemy\extension.py", line 881, in _call_for_binds
+    getattr(metadata, op_name)(bind=engine)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\schema.py", line 5930, in create_all
+    bind._run_ddl_visitor(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 3270, in _run_ddl_visitor
+    conn._run_ddl_visitor(visitorcallable, element, **kwargs)
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2469, in _run_ddl_visitor
+    ).traverse_single(element)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\visitors.py", line 661, in traverse_single
+    return meth(obj, **kw)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 964, in visit_metadata
+    [t for t in tables if self._can_create_table(t)]
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 964, in <listcomp>
+    [t for t in tables if self._can_create_table(t)]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\sql\ddl.py", line 929, in _can_create_table
+    return not self.checkfirst or not self.dialect.has_table(
+                                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in has_table
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\reflection.py", line 90, in cache
+    return fn(self, con, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 2332, in has_table
+    info = self._get_table_pragma(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 3042, in _get_table_pragma
+    cursor = connection.exec_driver_sql(statement)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1781, in exec_driver_sql
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\singa\OneDrive\Desktop\imagebasedproject\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) disk I/O error
+[SQL: PRAGMA main.table_info("users")]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+WARNING:__main__:Starting with animal JSON fallback enabled
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\config.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/Temp/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\ml_bridge.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/Temp/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\ml_bridge.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/Temp/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392
+INFO:werkzeug: * Detected change in 'C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\ml_bridge.py', reloading
+INFO:werkzeug: * Restarting with stat
+BREED_MODEL_PATH does not exist at C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib; using C:\Users\singa\OneDrive\Desktop\imagebasedproject\ml\artifacts\breed_classifier.joblib
+INFO:__main__:Database initialized at sqlite:///C:/Users/singa/AppData/Local/Temp/imagebasedproject/livestock.db with tables: animals, breeding_records, health_reports, schemes, timeline_events, users, vaccinations
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 138-314-392

@@ -1,0 +1,272 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/pages/AnimalRegistration.jsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=563402d0"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=563402d0"; const useState = __vite__cjsImport3_react["useState"];
+import api from "/src/api/client.js";
+export default function AnimalRegistration() {
+  _s();
+  const [prediction, setPrediction] = useState(null);
+  const [message, setMessage] = useState("");
+  async function predict(event) {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    const body = new FormData();
+    body.append("image", file);
+    const { data } = await api.post("/predict", body);
+    setPrediction(data);
+  }
+  async function submit(event) {
+    event.preventDefault();
+    setMessage("");
+    const form = new FormData(event.currentTarget);
+    if (prediction?.breed && prediction.breed !== "Unknown") {
+      form.set("breed", prediction.breed);
+      form.set("confidence_score", prediction.confidence);
+    }
+    const { data } = await api.post("/animals", form);
+    setPrediction(data.prediction);
+    setMessage(`Registered ${data.animal.animal_id}`);
+    event.currentTarget.reset();
+  }
+  return /* @__PURE__ */ jsxDEV("form", { onSubmit: submit, className: "grid gap-4", children: [
+    /* @__PURE__ */ jsxDEV("section", { className: "panel", children: [
+      /* @__PURE__ */ jsxDEV("h2", { className: "font-bold", children: "Animal Registration" }, void 0, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 53,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { className: "mt-4 grid gap-3 md:grid-cols-3", children: [
+        /* @__PURE__ */ jsxDEV(Field, { name: "animal_id", label: "Animal ID", required: true }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 55,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "owner_id", label: "Owner User ID", required: true }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 56,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "species", label: "Species", as: "select", options: ["Cow", "Buffalo"] }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 57,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "breed", label: "Breed" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 58,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "gender", label: "Gender", as: "select", options: ["Female", "Male"] }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 59,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "dob", label: "Date of Birth", type: "date" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 60,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "color", label: "Color" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 61,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "district", label: "District" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 62,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "latitude", label: "Latitude" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 63,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV(Field, { name: "longitude", label: "Longitude" }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 64,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("label", { className: "md:col-span-3", children: [
+          /* @__PURE__ */ jsxDEV("span", { className: "label", children: "Physical Marks" }, void 0, false, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 65,
+            columnNumber: 44
+          }, this),
+          /* @__PURE__ */ jsxDEV("textarea", { className: "input", name: "marks" }, void 0, false, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 65,
+            columnNumber: 89
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 65,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 54,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 52,
+      columnNumber: 7
+    }, this),
+    /* @__PURE__ */ jsxDEV("section", { className: "panel", children: [
+      /* @__PURE__ */ jsxDEV("h2", { className: "font-bold", children: "Image Upload and AI Prediction" }, void 0, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 69,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV("input", { className: "input mt-3", name: "image", type: "file", accept: "image/*", onChange: predict }, void 0, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 70,
+        columnNumber: 9
+      }, this),
+      prediction && /* @__PURE__ */ jsxDEV("div", { className: "mt-3 grid gap-2 rounded-md bg-milk p-3 sm:grid-cols-2", children: [
+        /* @__PURE__ */ jsxDEV("div", { children: [
+          /* @__PURE__ */ jsxDEV("span", { className: "text-sm text-stone-600", children: "Breed" }, void 0, false, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 73,
+            columnNumber: 18
+          }, this),
+          /* @__PURE__ */ jsxDEV("div", { className: "font-bold", children: prediction.breed }, void 0, false, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 73,
+            columnNumber: 71
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 73,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { children: [
+          /* @__PURE__ */ jsxDEV("span", { className: "text-sm text-stone-600", children: "Confidence" }, void 0, false, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 74,
+            columnNumber: 18
+          }, this),
+          /* @__PURE__ */ jsxDEV("div", { className: "font-bold", children: [
+            prediction.confidence,
+            "%"
+          ] }, void 0, true, {
+            fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+            lineNumber: 74,
+            columnNumber: 76
+          }, this)
+        ] }, void 0, true, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 74,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { className: "h-2 rounded-full bg-stone-200 sm:col-span-2", children: /* @__PURE__ */ jsxDEV("div", { className: "h-2 rounded-full bg-clay", style: { width: `${Math.min(prediction.confidence || 0, 100)}%` } }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 76,
+          columnNumber: 15
+        }, this) }, void 0, false, {
+          fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+          lineNumber: 75,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 72,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 68,
+      columnNumber: 7
+    }, this),
+    message && /* @__PURE__ */ jsxDEV("div", { className: "rounded-md bg-green-50 px-3 py-2 text-sm text-green-700", children: message }, void 0, false, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 81,
+      columnNumber: 19
+    }, this),
+    /* @__PURE__ */ jsxDEV("button", { className: "btn w-fit", children: "Register Animal" }, void 0, false, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 82,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+    lineNumber: 51,
+    columnNumber: 5
+  }, this);
+}
+_s(AnimalRegistration, "dk4V7pRzlY7feAXeJyr7y6HOEPY=");
+_c = AnimalRegistration;
+function Field({ label, name, as, options = [], ...props }) {
+  if (as === "select") {
+    return /* @__PURE__ */ jsxDEV("label", { children: [
+      /* @__PURE__ */ jsxDEV("span", { className: "label", children: label }, void 0, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 89,
+        columnNumber: 19
+      }, this),
+      /* @__PURE__ */ jsxDEV("select", { className: "input", name, children: options.map((item) => /* @__PURE__ */ jsxDEV("option", { children: item }, item, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 89,
+        columnNumber: 118
+      }, this)) }, void 0, false, {
+        fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+        lineNumber: 89,
+        columnNumber: 57
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 89,
+      columnNumber: 12
+    }, this);
+  }
+  return /* @__PURE__ */ jsxDEV("label", { children: [
+    /* @__PURE__ */ jsxDEV("span", { className: "label", children: label }, void 0, false, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 91,
+      columnNumber: 17
+    }, this),
+    /* @__PURE__ */ jsxDEV("input", { className: "input", name, ...props }, void 0, false, {
+      fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+      lineNumber: 91,
+      columnNumber: 55
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx",
+    lineNumber: 91,
+    columnNumber: 10
+  }, this);
+}
+_c2 = Field;
+var _c, _c2;
+$RefreshReg$(_c, "AnimalRegistration");
+$RefreshReg$(_c2, "Field");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/singa/OneDrive/Desktop/imagebasedproject/frontend/src/pages/AnimalRegistration.jsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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Tyx1QkFBQyxXQUFNLFdBQVUsU0FBUSxNQUFZLEdBQUlJLFNBQXpDO0FBQUE7QUFBQTtBQUFBO0FBQUEsV0FBK0M7QUFBQSxPQUE1RjtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBQStGO0FBQ3hHO0FBQUNHLE1BTFFSO0FBQUssSUFBQVMsSUFBQUQ7QUFBQSxhQUFBQyxJQUFBO0FBQUEsYUFBQUQsS0FBQSIsIm5hbWVzIjpbInVzZVN0YXRlIiwiYXBpIiwiQW5pbWFsUmVnaXN0cmF0aW9uIiwiX3MiLCJwcmVkaWN0aW9uIiwic2V0UHJlZGljdGlvbiIsIm1lc3NhZ2UiLCJzZXRNZXNzYWdlIiwicHJlZGljdCIsImV2ZW50IiwiZmlsZSIsInRhcmdldCIsImZpbGVzIiwiYm9keSIsIkZvcm1EYXRhIiwiYXBwZW5kIiwiZGF0YSIsInBvc3QiLCJzdWJtaXQiLCJwcmV2ZW50RGVmYXVsdCIsImZvcm0iLCJjdXJyZW50VGFyZ2V0IiwiYnJlZWQiLCJzZXQiLCJjb25maWRlbmNlIiwiYW5pbWFsIiwiYW5pbWFsX2lkIiwicmVzZXQiLCJ3aWR0aCIsIk1hdGgiLCJtaW4iLCJGaWVsZCIsImxhYmVsIiwibmFtZSIsImFzIiwib3B0aW9ucyIsInByb3BzIiwibWFwIiwiaXRlbSIsIl9jMiIsIl9jIl0sImlnbm9yZUxpc3QiOltdLCJzb3VyY2VzIjpbIkFuaW1hbFJlZ2lzdHJhdGlvbi5qc3giXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tIFwicmVhY3RcIjtcbmltcG9ydCBhcGkgZnJvbSBcIi4uL2FwaS9jbGllbnRcIjtcblxuZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gQW5pbWFsUmVnaXN0cmF0aW9uKCkge1xuICBjb25zdCBbcHJlZGljdGlvbiwgc2V0UHJlZGljdGlvbl0gPSB1c2VTdGF0ZShudWxsKTtcbiAgY29uc3QgW21lc3NhZ2UsIHNldE1lc3NhZ2VdID0gdXNlU3RhdGUoXCJcIik7XG5cbiAgYXN5bmMgZnVuY3Rpb24gcHJlZGljdChldmVudCkge1xuICAgIGNvbnN0IGZpbGUgPSBldmVudC50YXJnZXQuZmlsZXM/LlswXTtcbiAgICBpZiAoIWZpbGUpIHJldHVybjtcbiAgICBjb25zdCBib2R5ID0gbmV3IEZvcm1EYXRhKCk7XG4gICAgYm9keS5hcHBlbmQoXCJpbWFnZVwiLCBmaWxlKTtcbiAgICBjb25zdCB7IGRhdGEgfSA9IGF3YWl0IGFwaS5wb3N0KFwiL3ByZWRpY3RcIiwgYm9keSk7XG4gICAgc2V0UHJlZGljdGlvbihkYXRhKTtcbiAgfVxuXG4gIGFzeW5jIGZ1bmN0aW9uIHN1Ym1pdChldmVudCkge1xuICAgIGV2ZW50LnByZXZlbnREZWZhdWx0KCk7XG4gICAgc2V0TWVzc2FnZShcIlwiKTtcbiAgICBjb25zdCBmb3JtID0gbmV3IEZvcm1EYXRhKGV2ZW50LmN1cnJlbnRUYXJnZXQpO1xuICAgIGlmIChwcmVkaWN0aW9uPy5icmVlZCAmJiBwcmVkaWN0aW9uLmJyZWVkICE9PSBcIlVua25vd25cIikge1xuICAgICAgZm9ybS5zZXQoXCJicmVlZFwiLCBwcmVkaWN0aW9uLmJyZWVkKTtcbiAgICAgIGZvcm0uc2V0KFwiY29uZmlkZW5jZV9zY29yZVwiLCBwcmVkaWN0aW9uLmNvbmZpZGVuY2UpO1xuICAgIH1cbiAgICBjb25zdCB7IGRhdGEgfSA9IGF3YWl0IGFwaS5wb3N0KFwiL2FuaW1hbHNcIiwgZm9ybSk7XG4gICAgc2V0UHJlZGljdGlvbihkYXRhLnByZWRpY3Rpb24pO1xuICAgIHNldE1lc3NhZ2UoYFJlZ2lzdGVyZWQgJHtkYXRhLmFuaW1hbC5hbmltYWxfaWR9YCk7XG4gICAgZXZlbnQuY3VycmVudFRhcmdldC5yZXNldCgpO1xuICB9XG5cbiAgcmV0dXJuIChcbiAgICA8Zm9ybSBvblN1Ym1pdD17c3VibWl0fSBjbGFzc05hbWU9XCJncmlkIGdhcC00XCI+XG4gICAgICA8c2VjdGlvbiBjbGFzc05hbWU9XCJwYW5lbFwiPlxuICAgICAgICA8aDIgY2xhc3NOYW1lPVwiZm9udC1ib2xkXCI+QW5pbWFsIFJlZ2lzdHJhdGlvbjwvaDI+XG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwibXQtNCBncmlkIGdhcC0zIG1kOmdyaWQtY29scy0zXCI+XG4gICAgICAgICAgPEZpZWxkIG5hbWU9XCJhbmltYWxfaWRcIiBsYWJlbD1cIkFuaW1hbCBJRFwiIHJlcXVpcmVkIC8+XG4gICAgICAgICAgPEZpZWxkIG5hbWU9XCJvd25lcl9pZFwiIGxhYmVsPVwiT3duZXIgVXNlciBJRFwiIHJlcXVpcmVkIC8+XG4gICAgICAgICAgPEZpZWxkIG5hbWU9XCJzcGVjaWVzXCIgbGFiZWw9XCJTcGVjaWVzXCIgYXM9XCJzZWxlY3RcIiBvcHRpb25zPXtbXCJDb3dcIiwgXCJCdWZmYWxvXCJdfSAvPlxuICAgICAgICAgIDxGaWVsZCBuYW1lPVwiYnJlZWRcIiBsYWJlbD1cIkJyZWVkXCIgLz5cbiAgICAgICAgICA8RmllbGQgbmFtZT1cImdlbmRlclwiIGxhYmVsPVwiR2VuZGVyXCIgYXM9XCJzZWxlY3RcIiBvcHRpb25zPXtbXCJGZW1hbGVcIiwgXCJNYWxlXCJdfSAvPlxuICAgICAgICAgIDxGaWVsZCBuYW1lPVwiZG9iXCIgbGFiZWw9XCJEYXRlIG9mIEJpcnRoXCIgdHlwZT1cImRhdGVcIiAvPlxuICAgICAgICAgIDxGaWVsZCBuYW1lPVwiY29sb3JcIiBsYWJlbD1cIkNvbG9yXCIgLz5cbiAgICAgICAgICA8RmllbGQgbmFtZT1cImRpc3RyaWN0XCIgbGFiZWw9XCJEaXN0cmljdFwiIC8+XG4gICAgICAgICAgPEZpZWxkIG5hbWU9XCJsYXRpdHVkZVwiIGxhYmVsPVwiTGF0aXR1ZGVcIiAvPlxuICAgICAgICAgIDxGaWVsZCBuYW1lPVwibG9uZ2l0dWRlXCIgbGFiZWw9XCJMb25naXR1ZGVcIiAvPlxuICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9XCJtZDpjb2wtc3Bhbi0zXCI+PHNwYW4gY2xhc3NOYW1lPVwibGFiZWxcIj5QaHlzaWNhbCBNYXJrczwvc3Bhbj48dGV4dGFyZWEgY2xhc3NOYW1lPVwiaW5wdXRcIiBuYW1lPVwibWFya3NcIiAvPjwvbGFiZWw+XG4gICAgICAgIDwvZGl2PlxuICAgICAgPC9zZWN0aW9uPlxuICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPVwicGFuZWxcIj5cbiAgICAgICAgPGgyIGNsYXNzTmFtZT1cImZvbnQtYm9sZFwiPkltYWdlIFVwbG9hZCBhbmQgQUkgUHJlZGljdGlvbjwvaDI+XG4gICAgICAgIDxpbnB1dCBjbGFzc05hbWU9XCJpbnB1dCBtdC0zXCIgbmFtZT1cImltYWdlXCIgdHlwZT1cImZpbGVcIiBhY2NlcHQ9XCJpbWFnZS8qXCIgb25DaGFuZ2U9e3ByZWRpY3R9IC8+XG4gICAgICAgIHtwcmVkaWN0aW9uICYmIChcbiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm10LTMgZ3JpZCBnYXAtMiByb3VuZGVkLW1kIGJnLW1pbGsgcC0zIHNtOmdyaWQtY29scy0yXCI+XG4gICAgICAgICAgICA8ZGl2PjxzcGFuIGNsYXNzTmFtZT1cInRleHQtc20gdGV4dC1zdG9uZS02MDBcIj5CcmVlZDwvc3Bhbj48ZGl2IGNsYXNzTmFtZT1cImZvbnQtYm9sZFwiPntwcmVkaWN0aW9uLmJyZWVkfTwvZGl2PjwvZGl2PlxuICAgICAgICAgICAgPGRpdj48c3BhbiBjbGFzc05hbWU9XCJ0ZXh0LXNtIHRleHQtc3RvbmUtNjAwXCI+Q29uZmlkZW5jZTwvc3Bhbj48ZGl2IGNsYXNzTmFtZT1cImZvbnQtYm9sZFwiPntwcmVkaWN0aW9uLmNvbmZpZGVuY2V9JTwvZGl2PjwvZGl2PlxuICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJoLTIgcm91bmRlZC1mdWxsIGJnLXN0b25lLTIwMCBzbTpjb2wtc3Bhbi0yXCI+XG4gICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiaC0yIHJvdW5kZWQtZnVsbCBiZy1jbGF5XCIgc3R5bGU9e3sgd2lkdGg6IGAke01hdGgubWluKHByZWRpY3Rpb24uY29uZmlkZW5jZSB8fCAwLCAxMDApfSVgIH19IC8+XG4gICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgKX1cbiAgICAgIDwvc2VjdGlvbj5cbiAgICAgIHttZXNzYWdlICYmIDxkaXYgY2xhc3NOYW1lPVwicm91bmRlZC1tZCBiZy1ncmVlbi01MCBweC0zIHB5LTIgdGV4dC1zbSB0ZXh0LWdyZWVuLTcwMFwiPnttZXNzYWdlfTwvZGl2Pn1cbiAgICAgIDxidXR0b24gY2xhc3NOYW1lPVwiYnRuIHctZml0XCI+UmVnaXN0ZXIgQW5pbWFsPC9idXR0b24+XG4gICAgPC9mb3JtPlxuICApO1xufVxuXG5mdW5jdGlvbiBGaWVsZCh7IGxhYmVsLCBuYW1lLCBhcywgb3B0aW9ucyA9IFtdLCAuLi5wcm9wcyB9KSB7XG4gIGlmIChhcyA9PT0gXCJzZWxlY3RcIikge1xuICAgIHJldHVybiA8bGFiZWw+PHNwYW4gY2xhc3NOYW1lPVwibGFiZWxcIj57bGFiZWx9PC9zcGFuPjxzZWxlY3QgY2xhc3NOYW1lPVwiaW5wdXRcIiBuYW1lPXtuYW1lfT57b3B0aW9ucy5tYXAoKGl0ZW0pID0+IDxvcHRpb24ga2V5PXtpdGVtfT57aXRlbX08L29wdGlvbj4pfTwvc2VsZWN0PjwvbGFiZWw+O1xuICB9XG4gIHJldHVybiA8bGFiZWw+PHNwYW4gY2xhc3NOYW1lPVwibGFiZWxcIj57bGFiZWx9PC9zcGFuPjxpbnB1dCBjbGFzc05hbWU9XCJpbnB1dFwiIG5hbWU9e25hbWV9IHsuLi5wcm9wc30gLz48L2xhYmVsPjtcbn1cbiJdLCJmaWxlIjoiQzovVXNlcnMvc2luZ2EvT25lRHJpdmUvRGVza3RvcC9pbWFnZWJhc2VkcHJvamVjdC9mcm9udGVuZC9zcmMvcGFnZXMvQW5pbWFsUmVnaXN0cmF0aW9uLmpzeCJ9

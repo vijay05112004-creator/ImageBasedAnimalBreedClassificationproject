@@ -1,0 +1,424 @@
+{
+  "history": {
+    "accuracy": [
+      0.1807580143213272,
+      0.4577259421348572,
+      0.5014577507972717,
+      0.5976676344871521,
+      0.6326530575752258,
+      0.7230320572853088,
+      0.7638484239578247,
+      0.7667638659477234,
+      0.8309037685394287,
+      0.8367347121238708,
+      0.8396501541137695,
+      0.8600583076477051,
+      0.8658891916275024,
+      0.8542274236679077,
+      0.8425655961036682
+    ],
+    "loss": [
+      2.768903970718384,
+      1.8340967893600464,
+      1.456365942955017,
+      1.1942912340164185,
+      1.1221158504486084,
+      0.9159442782402039,
+      0.794113039970398,
+      0.7204083800315857,
+      0.6095400452613831,
+      0.5854803919792175,
+      0.5721297860145569,
+      0.5409328937530518,
+      0.49697840213775635,
+      0.5041171312332153,
+      0.5139070153236389
+    ],
+    "val_accuracy": [
+      0.1860465109348297,
+      0.3720930218696594,
+      0.41860464215278625,
+      0.41860464215278625,
+      0.4651162922382355,
+      0.3488371968269348,
+      0.3720930218696594,
+      0.4883720874786377,
+      0.44186046719551086,
+      0.4883720874786377,
+      0.5116279125213623,
+      0.44186046719551086,
+      0.41860464215278625,
+      0.41860464215278625,
+      0.44186046719551086
+    ],
+    "val_loss": [
+      2.3760201930999756,
+      1.9904648065567017,
+      1.79597806930542,
+      1.7882487773895264,
+      1.7382140159606934,
+      1.884631633758545,
+      1.7550510168075562,
+      1.6927249431610107,
+      1.6617064476013184,
+      1.6849498748779297,
+      1.7052963972091675,
+      1.6956393718719482,
+      1.6881593465805054,
+      1.6904478073120117,
+      1.6951746940612793
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0003000000142492354,
+      0.0003000000142492354,
+      0.0003000000142492354,
+      0.0003000000142492354,
+      9.000000136438757e-05,
+      9.000000136438757e-05,
+      2.700000004551839e-05,
+      2.700000004551839e-05
+    ]
+  },
+  "summary": {
+    "model": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\breed_classifier.keras",
+    "best_model": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\best_model.keras",
+    "species_model": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\species_classifier.keras",
+    "label_encoder": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\label_encoder.pkl",
+    "label_mapping": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\label_mapping.json",
+    "metadata": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\backend\\models\\breed_metadata.json",
+    "backbone": "EfficientNetB3",
+    "training_date": "2026-06-25T04:02:37Z",
+    "mapping": {
+      "species": {
+        "0": "Buffalo",
+        "1": "Cow"
+      },
+      "breed": {
+        "0": "banni",
+        "1": "bhadawari",
+        "2": "deoni",
+        "3": "gir",
+        "4": "hallikar",
+        "5": "hariana",
+        "6": "jaffarabadi",
+        "7": "kankrej",
+        "8": "mehsana",
+        "9": "murrah",
+        "10": "nagpuri",
+        "11": "nili_ravi",
+        "12": "ongole",
+        "13": "pandharpuri",
+        "14": "rathi",
+        "15": "red_sindhi",
+        "16": "sahiwal",
+        "17": "surti",
+        "18": "tharparkar",
+        "19": "toda"
+      },
+      "class_to_animal": {
+        "banni": "Buffalo",
+        "bhadawari": "Buffalo",
+        "deoni": "Cow",
+        "gir": "Cow",
+        "hallikar": "Cow",
+        "hariana": "Cow",
+        "jaffarabadi": "Buffalo",
+        "kankrej": "Cow",
+        "mehsana": "Buffalo",
+        "murrah": "Buffalo",
+        "nagpuri": "Buffalo",
+        "nili_ravi": "Buffalo",
+        "ongole": "Cow",
+        "pandharpuri": "Buffalo",
+        "rathi": "Cow",
+        "red_sindhi": "Cow",
+        "sahiwal": "Cow",
+        "surti": "Buffalo",
+        "tharparkar": "Cow",
+        "toda": "Buffalo"
+      },
+      "class_to_breed": {
+        "banni": "Banni",
+        "bhadawari": "Bhadawari",
+        "deoni": "Deoni",
+        "gir": "Gir",
+        "hallikar": "Hallikar",
+        "hariana": "Hariana",
+        "jaffarabadi": "Jaffarabadi",
+        "kankrej": "Kankrej",
+        "mehsana": "Mehsana",
+        "murrah": "Murrah",
+        "nagpuri": "Nagpuri",
+        "nili_ravi": "Nili Ravi",
+        "ongole": "Ongole",
+        "pandharpuri": "Pandharpuri",
+        "rathi": "Rathi",
+        "red_sindhi": "Red Sindhi",
+        "sahiwal": "Sahiwal",
+        "surti": "Surti",
+        "tharparkar": "Tharparkar",
+        "toda": "Toda"
+      }
+    },
+    "classes": 20,
+    "breeds": [
+      "Banni",
+      "Bhadawari",
+      "Deoni",
+      "Gir",
+      "Hallikar",
+      "Hariana",
+      "Jaffarabadi",
+      "Kankrej",
+      "Mehsana",
+      "Murrah",
+      "Nagpuri",
+      "Nili Ravi",
+      "Ongole",
+      "Pandharpuri",
+      "Rathi",
+      "Red Sindhi",
+      "Sahiwal",
+      "Surti",
+      "Tharparkar",
+      "Toda"
+    ],
+    "species": [
+      "Buffalo",
+      "Cow"
+    ],
+    "total_images": 429,
+    "training_images": 343,
+    "validation_images": 43,
+    "testing_images": 43,
+    "split": {
+      "training": 0.8,
+      "validation": 0.1,
+      "testing": 0.1
+    },
+    "dataset_audit": {
+      "dataset": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset",
+      "total_supported_images": 429,
+      "counts_by_species_folder": {
+        "Buffalo": 199,
+        "Cow": 230
+      },
+      "misplaced_images": [],
+      "suspicious_images": [
+        {
+          "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\nagpuri\\Milky_Master_Waterproof_Cow_mat_.jpg",
+          "folder_species": "Buffalo",
+          "filename_hint": [
+            "Cow"
+          ],
+          "reason": "Filename/path text suggests the opposite species. Review visually before training."
+        },
+        {
+          "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\nagpuri\\Nagpuri_cow_ox_cow_Goat_Family_.jpg",
+          "folder_species": "Buffalo",
+          "filename_hint": [
+            "Cow"
+          ],
+          "reason": "Filename/path text suggests the opposite species. Review visually before training."
+        },
+        {
+          "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\pandharpuri\\FilePandharpuri_Breed_Cattle_at_.jpg",
+          "folder_species": "Buffalo",
+          "filename_hint": [
+            "Cow"
+          ],
+          "reason": "Filename/path text suggests the opposite species. Review visually before training."
+        }
+      ],
+      "ok": true
+    },
+    "images_per_breed": [
+      {
+        "class_name": "banni",
+        "animal": "Buffalo",
+        "breed": "Banni",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "bhadawari",
+        "animal": "Buffalo",
+        "breed": "Bhadawari",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "deoni",
+        "animal": "Cow",
+        "breed": "Deoni",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "gir",
+        "animal": "Cow",
+        "breed": "Gir",
+        "number_of_images": 33
+      },
+      {
+        "class_name": "hallikar",
+        "animal": "Cow",
+        "breed": "Hallikar",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "hariana",
+        "animal": "Cow",
+        "breed": "Hariana",
+        "number_of_images": 21
+      },
+      {
+        "class_name": "jaffarabadi",
+        "animal": "Buffalo",
+        "breed": "Jaffarabadi",
+        "number_of_images": 18
+      },
+      {
+        "class_name": "kankrej",
+        "animal": "Cow",
+        "breed": "Kankrej",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "mehsana",
+        "animal": "Buffalo",
+        "breed": "Mehsana",
+        "number_of_images": 15
+      },
+      {
+        "class_name": "murrah",
+        "animal": "Buffalo",
+        "breed": "Murrah",
+        "number_of_images": 21
+      },
+      {
+        "class_name": "nagpuri",
+        "animal": "Buffalo",
+        "breed": "Nagpuri",
+        "number_of_images": 24
+      },
+      {
+        "class_name": "nili_ravi",
+        "animal": "Buffalo",
+        "breed": "Nili Ravi",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "ongole",
+        "animal": "Cow",
+        "breed": "Ongole",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "pandharpuri",
+        "animal": "Buffalo",
+        "breed": "Pandharpuri",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "rathi",
+        "animal": "Cow",
+        "breed": "Rathi",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "red_sindhi",
+        "animal": "Cow",
+        "breed": "Red Sindhi",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "sahiwal",
+        "animal": "Cow",
+        "breed": "Sahiwal",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "surti",
+        "animal": "Buffalo",
+        "breed": "Surti",
+        "number_of_images": 15
+      },
+      {
+        "class_name": "tharparkar",
+        "animal": "Cow",
+        "breed": "Tharparkar",
+        "number_of_images": 22
+      },
+      {
+        "class_name": "toda",
+        "animal": "Buffalo",
+        "breed": "Toda",
+        "number_of_images": 18
+      }
+    ],
+    "species_overall_accuracy": 97.67441860465115,
+    "species_per_class_accuracy": {
+      "Buffalo": 100.0,
+      "Cow": 95.45454545454545
+    },
+    "breed_overall_accuracy": 53.48837209302325,
+    "breed_per_class_accuracy": {
+      "banni": 100.0,
+      "bhadawari": 50.0,
+      "deoni": 50.0,
+      "gir": 66.66666666666666,
+      "hallikar": 100.0,
+      "hariana": 50.0,
+      "jaffarabadi": 50.0,
+      "kankrej": 50.0,
+      "mehsana": 0.0,
+      "murrah": 50.0,
+      "nagpuri": 100.0,
+      "nili_ravi": 50.0,
+      "ongole": 66.66666666666666,
+      "pandharpuri": 0.0,
+      "rathi": 100.0,
+      "red_sindhi": 50.0,
+      "sahiwal": 50.0,
+      "surti": 0.0,
+      "tharparkar": 0.0,
+      "toda": 50.0
+    },
+    "training_accuracy": 90.67055583000183,
+    "validation_accuracy": 46.51162922382355,
+    "testing_accuracy": 53.48837209302325,
+    "final_metrics": {
+      "accuracy": 0.8425655961036682,
+      "loss": 0.5139070153236389,
+      "val_accuracy": 0.44186046719551086,
+      "val_loss": 1.6951746940612793,
+      "learning_rate": 2.700000004551839e-05
+    },
+    "species_final_metrics": {
+      "accuracy": 0.9854227304458618,
+      "loss": 0.051009368151426315,
+      "val_accuracy": 0.930232584476471,
+      "val_loss": 0.23284952342510223,
+      "learning_rate": 2.700000004551839e-05
+    },
+    "fine_tune_metrics": {
+      "accuracy": 0.6909620761871338,
+      "loss": 1.1707439422607422,
+      "val_accuracy": 0.4651162922382355,
+      "val_loss": 1.6802830696105957,
+      "learning_rate": 9.999999747378752e-06
+    },
+    "species_fine_tune_metrics": {
+      "accuracy": 0.9591836929321289,
+      "loss": 0.13230179250240326,
+      "val_accuracy": 0.930232584476471,
+      "val_loss": 0.2211865335702896,
+      "learning_rate": 9.999999747378752e-06
+    }
+  }
+}

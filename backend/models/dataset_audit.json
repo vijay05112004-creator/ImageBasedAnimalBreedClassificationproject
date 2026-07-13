@@ -1,0 +1,36 @@
+{
+  "dataset": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset",
+  "total_supported_images": 429,
+  "counts_by_species_folder": {
+    "Buffalo": 199,
+    "Cow": 230
+  },
+  "misplaced_images": [],
+  "suspicious_images": [
+    {
+      "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\nagpuri\\Milky_Master_Waterproof_Cow_mat_.jpg",
+      "folder_species": "Buffalo",
+      "filename_hint": [
+        "Cow"
+      ],
+      "reason": "Filename/path text suggests the opposite species. Review visually before training."
+    },
+    {
+      "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\nagpuri\\Nagpuri_cow_ox_cow_Goat_Family_.jpg",
+      "folder_species": "Buffalo",
+      "filename_hint": [
+        "Cow"
+      ],
+      "reason": "Filename/path text suggests the opposite species. Review visually before training."
+    },
+    {
+      "path": "C:\\Users\\singa\\OneDrive\\Desktop\\imagebasedproject\\dataset\\buffalo\\pandharpuri\\FilePandharpuri_Breed_Cattle_at_.jpg",
+      "folder_species": "Buffalo",
+      "filename_hint": [
+        "Cow"
+      ],
+      "reason": "Filename/path text suggests the opposite species. Review visually before training."
+    }
+  ],
+  "ok": true
+}

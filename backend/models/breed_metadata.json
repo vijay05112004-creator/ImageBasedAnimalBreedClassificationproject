@@ -1,0 +1,1727 @@
+{
+  "by_class": {
+    "banni": {
+      "animal": "Buffalo",
+      "species": "Buffalo",
+      "breed": "Banni",
+      "class_name": "banni",
+      "number_of_images": 22,
+      "origin": "India",
+      "native_state": "India",
+      "milk_yield": "Unknown",
+      "average_weight": "Unknown",
+      "climate": "Tropical",
+      "purpose": "Milk",
+      "scientific_name": "Bubalus bubalis",
+      "description": "Banni is an Indian buffalo breed identified from the dataset.",
+      "characteristics": [
+        "Buffalo breed",
+        "Dataset-discovered class",
+        "Clear side-view images improve accuracy"
+      ],
+      "facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ],
+      "interesting_facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ]
+    },
+    "bhadawari": {
+      "species": "Buffalo",
+      "origin": "Uttar Pradesh and Madhya Pradesh",
+      "milk_yield": "5-8 litres/day",
+      "description": "A coppery-brown buffalo breed valued for high-fat milk.",
+      "characteristics": [
+        "Coppery coat",
+        "High fat milk",
+        "Medium body"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot ravine and riverine regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ],
+      "animal": "Buffalo",
+      "breed": "Bhadawari",
+      "class_name": "bhadawari",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ]
+    },
+    "deoni": {
+      "species": "Cow",
+      "origin": "Maharashtra, Karnataka, and Telangana",
+      "milk_yield": "5-9 litres/day",
+      "description": "A dual-purpose cattle breed with moderate milk production and strong draught ability.",
+      "characteristics": [
+        "Dual-purpose",
+        "Hardy",
+        "Moderate milk yield",
+        "Good draught ability"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Semi-arid Deccan regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ],
+      "animal": "Cow",
+      "breed": "Deoni",
+      "class_name": "deoni",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ]
+    },
+    "gir": {
+      "species": "Cow",
+      "origin": "Gujarat",
+      "milk_yield": "12-20 litres/day",
+      "description": "A hardy Indian dairy cattle breed with a convex forehead, long ears, and strong heat tolerance.",
+      "characteristics": [
+        "Red coat",
+        "Long ears",
+        "Convex forehead",
+        "Heat resistant"
+      ],
+      "average_weight": "385-545 kg",
+      "climate": "Hot and semi-arid tropical regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ],
+      "animal": "Cow",
+      "breed": "Gir",
+      "class_name": "gir",
+      "number_of_images": 33,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ]
+    },
+    "hallikar": {
+      "species": "Cow",
+      "origin": "Karnataka",
+      "milk_yield": "2-5 litres/day",
+      "description": "A compact draught cattle breed known for stamina and field utility.",
+      "characteristics": [
+        "Draught type",
+        "Compact build",
+        "Hardy",
+        "Good stamina"
+      ],
+      "average_weight": "300-430 kg",
+      "climate": "Dry tropical plateau",
+      "purpose": "Draught",
+      "interesting_facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ],
+      "animal": "Cow",
+      "breed": "Hallikar",
+      "class_name": "hallikar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ]
+    },
+    "hariana": {
+      "species": "Cow",
+      "origin": "Haryana, Uttar Pradesh, and Rajasthan",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy dual-purpose cattle breed known for draught utility, heat tolerance, and steady milk production.",
+      "characteristics": [
+        "Dual-purpose",
+        "Heat tolerant",
+        "Strong draught ability",
+        "White to light grey coat"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot northern plains",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ],
+      "animal": "Cow",
+      "breed": "Hariana",
+      "class_name": "hariana",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ]
+    },
+    "jaffarabadi": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "8-14 litres/day",
+      "description": "A large buffalo breed with massive head, broad forehead, and very large drooping horns.",
+      "characteristics": [
+        "Huge body",
+        "Drooping horns",
+        "Broad forehead",
+        "Massive head"
+      ],
+      "average_weight": "550-800 kg",
+      "climate": "Coastal and semi-arid Gujarat",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ],
+      "animal": "Buffalo",
+      "breed": "Jaffarabadi",
+      "class_name": "jaffarabadi",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ]
+    },
+    "kankrej": {
+      "species": "Cow",
+      "origin": "Gujarat and Rajasthan",
+      "milk_yield": "8-12 litres/day",
+      "description": "A dual-purpose cattle breed with grey coat, lyre-shaped horns, and a pronounced hump.",
+      "characteristics": [
+        "Grey coat",
+        "Large lyre horns",
+        "Large hump",
+        "Hardy build"
+      ],
+      "average_weight": "430-550 kg",
+      "climate": "Dry and semi-arid regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ],
+      "animal": "Cow",
+      "breed": "Kankrej",
+      "class_name": "kankrej",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ]
+    },
+    "mehsana": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "6-12 litres/day",
+      "description": "A productive dairy buffalo breed developed from Murrah and Surti lineage.",
+      "characteristics": [
+        "Black coat",
+        "Curved horns",
+        "Long body",
+        "Good lactation length"
+      ],
+      "average_weight": "430-600 kg",
+      "climate": "Semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ],
+      "animal": "Buffalo",
+      "breed": "Mehsana",
+      "class_name": "mehsana",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ]
+    },
+    "murrah": {
+      "species": "Buffalo",
+      "origin": "Haryana/Punjab",
+      "milk_yield": "18-30 litres/day",
+      "description": "India's premier dairy buffalo breed, known for jet black coat and small tightly curled horns.",
+      "characteristics": [
+        "Jet black coat",
+        "Curled horns",
+        "Compact dairy body",
+        "High milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot northern plains with good water access",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ],
+      "animal": "Buffalo",
+      "breed": "Murrah",
+      "class_name": "murrah",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ]
+    },
+    "nagpuri": {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy buffalo breed recognized by very long curved horns and lean body.",
+      "characteristics": [
+        "Very long horns",
+        "Lean body",
+        "Hardy",
+        "Dry-region adapted"
+      ],
+      "average_weight": "400-525 kg",
+      "climate": "Hot and dry regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nagpuri",
+      "class_name": "nagpuri",
+      "number_of_images": 24,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ]
+    },
+    "nili_ravi": {
+      "species": "Buffalo",
+      "origin": "Punjab",
+      "milk_yield": "8-15 litres/day",
+      "description": "A dairy buffalo breed with black body, white markings, and strong production potential.",
+      "characteristics": [
+        "Black body",
+        "White markings",
+        "Good milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nili Ravi",
+      "class_name": "nili_ravi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ]
+    },
+    "ongole": {
+      "species": "Cow",
+      "origin": "Andhra Pradesh",
+      "milk_yield": "5-10 litres/day",
+      "description": "A muscular white cattle breed recognized for draught strength, disease resistance, and large hump.",
+      "characteristics": [
+        "White coat",
+        "Huge hump",
+        "Muscular body",
+        "Disease resistant"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot coastal and inland tropical regions",
+      "purpose": "Draught and dual-purpose",
+      "interesting_facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ],
+      "animal": "Cow",
+      "breed": "Ongole",
+      "class_name": "ongole",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ]
+    },
+    "pandharpuri": {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "6-12 litres/day",
+      "description": "A dairy buffalo breed known for extremely long backward sword-shaped horns.",
+      "characteristics": [
+        "Extremely long backward horns",
+        "Dairy type",
+        "Good milk production"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Semi-arid Maharashtra",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ],
+      "animal": "Buffalo",
+      "breed": "Pandharpuri",
+      "class_name": "pandharpuri",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ]
+    },
+    "rathi": {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "6-12 litres/day",
+      "description": "A compact dairy breed from northwestern India, appreciated for steady milk yield under harsh climates.",
+      "characteristics": [
+        "Hardy",
+        "Efficient feeder",
+        "Suitable for dry zones",
+        "Brown patches"
+      ],
+      "average_weight": "280-420 kg",
+      "climate": "Arid and semi-arid zones",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ],
+      "animal": "Cow",
+      "breed": "Rathi",
+      "class_name": "rathi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ]
+    },
+    "red_sindhi": {
+      "species": "Cow",
+      "origin": "Sindh and western India",
+      "milk_yield": "8-15 litres/day",
+      "description": "A red dairy cattle breed valued for heat tolerance and regular milk production.",
+      "characteristics": [
+        "Red coat",
+        "Heat tolerant",
+        "Regular lactation",
+        "Easy to manage"
+      ],
+      "average_weight": "340-450 kg",
+      "climate": "Hot arid and semi-arid regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ],
+      "animal": "Cow",
+      "breed": "Red Sindhi",
+      "class_name": "red_sindhi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ]
+    },
+    "sahiwal": {
+      "species": "Cow",
+      "origin": "Punjab",
+      "milk_yield": "10-18 litres/day",
+      "description": "A high-yielding zebu dairy cattle breed known for reddish-brown coat and loose skin.",
+      "characteristics": [
+        "Reddish brown coat",
+        "Loose skin",
+        "Docile",
+        "High butterfat milk"
+      ],
+      "average_weight": "400-500 kg",
+      "climate": "Hot, humid, and irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ],
+      "animal": "Cow",
+      "breed": "Sahiwal",
+      "class_name": "sahiwal",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ]
+    },
+    "surti": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "5-10 litres/day",
+      "description": "A medium-sized dairy buffalo breed often showing white markings and sickle-shaped horns.",
+      "characteristics": [
+        "White markings",
+        "Flat sickle horns",
+        "Rich milk",
+        "Efficient feeder"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Humid to semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ],
+      "animal": "Buffalo",
+      "breed": "Surti",
+      "class_name": "surti",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ]
+    },
+    "tharparkar": {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "8-14 litres/day",
+      "description": "A resilient cattle breed adapted to arid and semi-arid regions.",
+      "characteristics": [
+        "Drought tolerant",
+        "Light grey coat",
+        "Good milk yield",
+        "Arid-zone adapted"
+      ],
+      "average_weight": "380-500 kg",
+      "climate": "Arid and semi-arid desert margins",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ],
+      "animal": "Cow",
+      "breed": "Tharparkar",
+      "class_name": "tharparkar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ]
+    },
+    "toda": {
+      "species": "Buffalo",
+      "origin": "Nilgiri Hills",
+      "milk_yield": "3-7 litres/day",
+      "description": "A hill buffalo breed adapted to the Nilgiri region.",
+      "characteristics": [
+        "Hill adapted",
+        "Strong body",
+        "Distinctive horns"
+      ],
+      "average_weight": "380-550 kg",
+      "climate": "Cool hill climate",
+      "purpose": "Dairy and cultural utility",
+      "interesting_facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ],
+      "animal": "Buffalo",
+      "breed": "Toda",
+      "class_name": "toda",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ]
+    }
+  },
+  "classes": [
+    {
+      "animal": "Buffalo",
+      "species": "Buffalo",
+      "breed": "Banni",
+      "class_name": "banni",
+      "number_of_images": 22,
+      "origin": "India",
+      "native_state": "India",
+      "milk_yield": "Unknown",
+      "average_weight": "Unknown",
+      "climate": "Tropical",
+      "purpose": "Milk",
+      "scientific_name": "Bubalus bubalis",
+      "description": "Banni is an Indian buffalo breed identified from the dataset.",
+      "characteristics": [
+        "Buffalo breed",
+        "Dataset-discovered class",
+        "Clear side-view images improve accuracy"
+      ],
+      "facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ],
+      "interesting_facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Uttar Pradesh and Madhya Pradesh",
+      "milk_yield": "5-8 litres/day",
+      "description": "A coppery-brown buffalo breed valued for high-fat milk.",
+      "characteristics": [
+        "Coppery coat",
+        "High fat milk",
+        "Medium body"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot ravine and riverine regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ],
+      "animal": "Buffalo",
+      "breed": "Bhadawari",
+      "class_name": "bhadawari",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Maharashtra, Karnataka, and Telangana",
+      "milk_yield": "5-9 litres/day",
+      "description": "A dual-purpose cattle breed with moderate milk production and strong draught ability.",
+      "characteristics": [
+        "Dual-purpose",
+        "Hardy",
+        "Moderate milk yield",
+        "Good draught ability"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Semi-arid Deccan regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ],
+      "animal": "Cow",
+      "breed": "Deoni",
+      "class_name": "deoni",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Gujarat",
+      "milk_yield": "12-20 litres/day",
+      "description": "A hardy Indian dairy cattle breed with a convex forehead, long ears, and strong heat tolerance.",
+      "characteristics": [
+        "Red coat",
+        "Long ears",
+        "Convex forehead",
+        "Heat resistant"
+      ],
+      "average_weight": "385-545 kg",
+      "climate": "Hot and semi-arid tropical regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ],
+      "animal": "Cow",
+      "breed": "Gir",
+      "class_name": "gir",
+      "number_of_images": 33,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Karnataka",
+      "milk_yield": "2-5 litres/day",
+      "description": "A compact draught cattle breed known for stamina and field utility.",
+      "characteristics": [
+        "Draught type",
+        "Compact build",
+        "Hardy",
+        "Good stamina"
+      ],
+      "average_weight": "300-430 kg",
+      "climate": "Dry tropical plateau",
+      "purpose": "Draught",
+      "interesting_facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ],
+      "animal": "Cow",
+      "breed": "Hallikar",
+      "class_name": "hallikar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Haryana, Uttar Pradesh, and Rajasthan",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy dual-purpose cattle breed known for draught utility, heat tolerance, and steady milk production.",
+      "characteristics": [
+        "Dual-purpose",
+        "Heat tolerant",
+        "Strong draught ability",
+        "White to light grey coat"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot northern plains",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ],
+      "animal": "Cow",
+      "breed": "Hariana",
+      "class_name": "hariana",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "8-14 litres/day",
+      "description": "A large buffalo breed with massive head, broad forehead, and very large drooping horns.",
+      "characteristics": [
+        "Huge body",
+        "Drooping horns",
+        "Broad forehead",
+        "Massive head"
+      ],
+      "average_weight": "550-800 kg",
+      "climate": "Coastal and semi-arid Gujarat",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ],
+      "animal": "Buffalo",
+      "breed": "Jaffarabadi",
+      "class_name": "jaffarabadi",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Gujarat and Rajasthan",
+      "milk_yield": "8-12 litres/day",
+      "description": "A dual-purpose cattle breed with grey coat, lyre-shaped horns, and a pronounced hump.",
+      "characteristics": [
+        "Grey coat",
+        "Large lyre horns",
+        "Large hump",
+        "Hardy build"
+      ],
+      "average_weight": "430-550 kg",
+      "climate": "Dry and semi-arid regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ],
+      "animal": "Cow",
+      "breed": "Kankrej",
+      "class_name": "kankrej",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "6-12 litres/day",
+      "description": "A productive dairy buffalo breed developed from Murrah and Surti lineage.",
+      "characteristics": [
+        "Black coat",
+        "Curved horns",
+        "Long body",
+        "Good lactation length"
+      ],
+      "average_weight": "430-600 kg",
+      "climate": "Semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ],
+      "animal": "Buffalo",
+      "breed": "Mehsana",
+      "class_name": "mehsana",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Haryana/Punjab",
+      "milk_yield": "18-30 litres/day",
+      "description": "India's premier dairy buffalo breed, known for jet black coat and small tightly curled horns.",
+      "characteristics": [
+        "Jet black coat",
+        "Curled horns",
+        "Compact dairy body",
+        "High milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot northern plains with good water access",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ],
+      "animal": "Buffalo",
+      "breed": "Murrah",
+      "class_name": "murrah",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy buffalo breed recognized by very long curved horns and lean body.",
+      "characteristics": [
+        "Very long horns",
+        "Lean body",
+        "Hardy",
+        "Dry-region adapted"
+      ],
+      "average_weight": "400-525 kg",
+      "climate": "Hot and dry regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nagpuri",
+      "class_name": "nagpuri",
+      "number_of_images": 24,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Punjab",
+      "milk_yield": "8-15 litres/day",
+      "description": "A dairy buffalo breed with black body, white markings, and strong production potential.",
+      "characteristics": [
+        "Black body",
+        "White markings",
+        "Good milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nili Ravi",
+      "class_name": "nili_ravi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Andhra Pradesh",
+      "milk_yield": "5-10 litres/day",
+      "description": "A muscular white cattle breed recognized for draught strength, disease resistance, and large hump.",
+      "characteristics": [
+        "White coat",
+        "Huge hump",
+        "Muscular body",
+        "Disease resistant"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot coastal and inland tropical regions",
+      "purpose": "Draught and dual-purpose",
+      "interesting_facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ],
+      "animal": "Cow",
+      "breed": "Ongole",
+      "class_name": "ongole",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "6-12 litres/day",
+      "description": "A dairy buffalo breed known for extremely long backward sword-shaped horns.",
+      "characteristics": [
+        "Extremely long backward horns",
+        "Dairy type",
+        "Good milk production"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Semi-arid Maharashtra",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ],
+      "animal": "Buffalo",
+      "breed": "Pandharpuri",
+      "class_name": "pandharpuri",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "6-12 litres/day",
+      "description": "A compact dairy breed from northwestern India, appreciated for steady milk yield under harsh climates.",
+      "characteristics": [
+        "Hardy",
+        "Efficient feeder",
+        "Suitable for dry zones",
+        "Brown patches"
+      ],
+      "average_weight": "280-420 kg",
+      "climate": "Arid and semi-arid zones",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ],
+      "animal": "Cow",
+      "breed": "Rathi",
+      "class_name": "rathi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Sindh and western India",
+      "milk_yield": "8-15 litres/day",
+      "description": "A red dairy cattle breed valued for heat tolerance and regular milk production.",
+      "characteristics": [
+        "Red coat",
+        "Heat tolerant",
+        "Regular lactation",
+        "Easy to manage"
+      ],
+      "average_weight": "340-450 kg",
+      "climate": "Hot arid and semi-arid regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ],
+      "animal": "Cow",
+      "breed": "Red Sindhi",
+      "class_name": "red_sindhi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Punjab",
+      "milk_yield": "10-18 litres/day",
+      "description": "A high-yielding zebu dairy cattle breed known for reddish-brown coat and loose skin.",
+      "characteristics": [
+        "Reddish brown coat",
+        "Loose skin",
+        "Docile",
+        "High butterfat milk"
+      ],
+      "average_weight": "400-500 kg",
+      "climate": "Hot, humid, and irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ],
+      "animal": "Cow",
+      "breed": "Sahiwal",
+      "class_name": "sahiwal",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "5-10 litres/day",
+      "description": "A medium-sized dairy buffalo breed often showing white markings and sickle-shaped horns.",
+      "characteristics": [
+        "White markings",
+        "Flat sickle horns",
+        "Rich milk",
+        "Efficient feeder"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Humid to semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ],
+      "animal": "Buffalo",
+      "breed": "Surti",
+      "class_name": "surti",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ]
+    },
+    {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "8-14 litres/day",
+      "description": "A resilient cattle breed adapted to arid and semi-arid regions.",
+      "characteristics": [
+        "Drought tolerant",
+        "Light grey coat",
+        "Good milk yield",
+        "Arid-zone adapted"
+      ],
+      "average_weight": "380-500 kg",
+      "climate": "Arid and semi-arid desert margins",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ],
+      "animal": "Cow",
+      "breed": "Tharparkar",
+      "class_name": "tharparkar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "origin": "Nilgiri Hills",
+      "milk_yield": "3-7 litres/day",
+      "description": "A hill buffalo breed adapted to the Nilgiri region.",
+      "characteristics": [
+        "Hill adapted",
+        "Strong body",
+        "Distinctive horns"
+      ],
+      "average_weight": "380-550 kg",
+      "climate": "Cool hill climate",
+      "purpose": "Dairy and cultural utility",
+      "interesting_facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ],
+      "animal": "Buffalo",
+      "breed": "Toda",
+      "class_name": "toda",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ]
+    }
+  ],
+  "by_breed": {
+    "Banni": {
+      "animal": "Buffalo",
+      "species": "Buffalo",
+      "breed": "Banni",
+      "class_name": "banni",
+      "number_of_images": 22,
+      "origin": "India",
+      "native_state": "India",
+      "milk_yield": "Unknown",
+      "average_weight": "Unknown",
+      "climate": "Tropical",
+      "purpose": "Milk",
+      "scientific_name": "Bubalus bubalis",
+      "description": "Banni is an Indian buffalo breed identified from the dataset.",
+      "characteristics": [
+        "Buffalo breed",
+        "Dataset-discovered class",
+        "Clear side-view images improve accuracy"
+      ],
+      "facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ],
+      "interesting_facts": [
+        "Banni images are available in the buffalo dataset folder."
+      ]
+    },
+    "Bhadawari": {
+      "species": "Buffalo",
+      "origin": "Uttar Pradesh and Madhya Pradesh",
+      "milk_yield": "5-8 litres/day",
+      "description": "A coppery-brown buffalo breed valued for high-fat milk.",
+      "characteristics": [
+        "Coppery coat",
+        "High fat milk",
+        "Medium body"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot ravine and riverine regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ],
+      "animal": "Buffalo",
+      "breed": "Bhadawari",
+      "class_name": "bhadawari",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Bhadawari milk is known for very high fat.",
+        "The coppery coat helps distinguish it from black buffalo breeds."
+      ]
+    },
+    "Deoni": {
+      "species": "Cow",
+      "origin": "Maharashtra, Karnataka, and Telangana",
+      "milk_yield": "5-9 litres/day",
+      "description": "A dual-purpose cattle breed with moderate milk production and strong draught ability.",
+      "characteristics": [
+        "Dual-purpose",
+        "Hardy",
+        "Moderate milk yield",
+        "Good draught ability"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Semi-arid Deccan regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ],
+      "animal": "Cow",
+      "breed": "Deoni",
+      "class_name": "deoni",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Deoni cattle are common near the Maharashtra-Karnataka-Telangana border.",
+        "The breed is recognized for hardiness and farm utility."
+      ]
+    },
+    "Gir": {
+      "species": "Cow",
+      "origin": "Gujarat",
+      "milk_yield": "12-20 litres/day",
+      "description": "A hardy Indian dairy cattle breed with a convex forehead, long ears, and strong heat tolerance.",
+      "characteristics": [
+        "Red coat",
+        "Long ears",
+        "Convex forehead",
+        "Heat resistant"
+      ],
+      "average_weight": "385-545 kg",
+      "climate": "Hot and semi-arid tropical regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ],
+      "animal": "Cow",
+      "breed": "Gir",
+      "class_name": "gir",
+      "number_of_images": 33,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Gir cattle are widely used in tropical dairy improvement programs.",
+        "Their long pendulous ears help with heat dissipation."
+      ]
+    },
+    "Hallikar": {
+      "species": "Cow",
+      "origin": "Karnataka",
+      "milk_yield": "2-5 litres/day",
+      "description": "A compact draught cattle breed known for stamina and field utility.",
+      "characteristics": [
+        "Draught type",
+        "Compact build",
+        "Hardy",
+        "Good stamina"
+      ],
+      "average_weight": "300-430 kg",
+      "climate": "Dry tropical plateau",
+      "purpose": "Draught",
+      "interesting_facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ],
+      "animal": "Cow",
+      "breed": "Hallikar",
+      "class_name": "hallikar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hallikar is one of Karnataka's important draught breeds.",
+        "It is valued for agility and endurance."
+      ]
+    },
+    "Hariana": {
+      "species": "Cow",
+      "origin": "Haryana, Uttar Pradesh, and Rajasthan",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy dual-purpose cattle breed known for draught utility, heat tolerance, and steady milk production.",
+      "characteristics": [
+        "Dual-purpose",
+        "Heat tolerant",
+        "Strong draught ability",
+        "White to light grey coat"
+      ],
+      "average_weight": "350-500 kg",
+      "climate": "Hot northern plains",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ],
+      "animal": "Cow",
+      "breed": "Hariana",
+      "class_name": "hariana",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Hariana cattle are closely associated with traditional farming systems.",
+        "The breed is known for strong bullocks."
+      ]
+    },
+    "Jaffarabadi": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "8-14 litres/day",
+      "description": "A large buffalo breed with massive head, broad forehead, and very large drooping horns.",
+      "characteristics": [
+        "Huge body",
+        "Drooping horns",
+        "Broad forehead",
+        "Massive head"
+      ],
+      "average_weight": "550-800 kg",
+      "climate": "Coastal and semi-arid Gujarat",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ],
+      "animal": "Buffalo",
+      "breed": "Jaffarabadi",
+      "class_name": "jaffarabadi",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Jaffarabadi is among the heaviest Indian buffalo breeds.",
+        "Its broad forehead and heavy horns are distinctive."
+      ]
+    },
+    "Kankrej": {
+      "species": "Cow",
+      "origin": "Gujarat and Rajasthan",
+      "milk_yield": "8-12 litres/day",
+      "description": "A dual-purpose cattle breed with grey coat, lyre-shaped horns, and a pronounced hump.",
+      "characteristics": [
+        "Grey coat",
+        "Large lyre horns",
+        "Large hump",
+        "Hardy build"
+      ],
+      "average_weight": "430-550 kg",
+      "climate": "Dry and semi-arid regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ],
+      "animal": "Cow",
+      "breed": "Kankrej",
+      "class_name": "kankrej",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Kankrej bulls are known for powerful draught work.",
+        "The breed is also called Wadhiar in parts of Gujarat."
+      ]
+    },
+    "Mehsana": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "6-12 litres/day",
+      "description": "A productive dairy buffalo breed developed from Murrah and Surti lineage.",
+      "characteristics": [
+        "Black coat",
+        "Curved horns",
+        "Long body",
+        "Good lactation length"
+      ],
+      "average_weight": "430-600 kg",
+      "climate": "Semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ],
+      "animal": "Buffalo",
+      "breed": "Mehsana",
+      "class_name": "mehsana",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Mehsana combines traits associated with Murrah and Surti buffaloes.",
+        "It is popular in organized dairy herds in Gujarat."
+      ]
+    },
+    "Murrah": {
+      "species": "Buffalo",
+      "origin": "Haryana/Punjab",
+      "milk_yield": "18-30 litres/day",
+      "description": "India's premier dairy buffalo breed, known for jet black coat and small tightly curled horns.",
+      "characteristics": [
+        "Jet black coat",
+        "Curled horns",
+        "Compact dairy body",
+        "High milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot northern plains with good water access",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ],
+      "animal": "Buffalo",
+      "breed": "Murrah",
+      "class_name": "murrah",
+      "number_of_images": 21,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Murrah is widely used for buffalo breed improvement.",
+        "Its tightly curled horns are a classic visual marker."
+      ]
+    },
+    "Nagpuri": {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "5-10 litres/day",
+      "description": "A hardy buffalo breed recognized by very long curved horns and lean body.",
+      "characteristics": [
+        "Very long horns",
+        "Lean body",
+        "Hardy",
+        "Dry-region adapted"
+      ],
+      "average_weight": "400-525 kg",
+      "climate": "Hot and dry regions",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nagpuri",
+      "class_name": "nagpuri",
+      "number_of_images": 24,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nagpuri buffaloes are famous for long horns.",
+        "They are adapted to low-rainfall areas of Maharashtra."
+      ]
+    },
+    "Nili Ravi": {
+      "species": "Buffalo",
+      "origin": "Punjab",
+      "milk_yield": "8-15 litres/day",
+      "description": "A dairy buffalo breed with black body, white markings, and strong production potential.",
+      "characteristics": [
+        "Black body",
+        "White markings",
+        "Good milk yield"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ],
+      "animal": "Buffalo",
+      "breed": "Nili Ravi",
+      "class_name": "nili_ravi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Nili Ravi is important in Punjab dairy systems.",
+        "White forehead and tail markings are common identifiers."
+      ]
+    },
+    "Ongole": {
+      "species": "Cow",
+      "origin": "Andhra Pradesh",
+      "milk_yield": "5-10 litres/day",
+      "description": "A muscular white cattle breed recognized for draught strength, disease resistance, and large hump.",
+      "characteristics": [
+        "White coat",
+        "Huge hump",
+        "Muscular body",
+        "Disease resistant"
+      ],
+      "average_weight": "450-650 kg",
+      "climate": "Hot coastal and inland tropical regions",
+      "purpose": "Draught and dual-purpose",
+      "interesting_facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ],
+      "animal": "Cow",
+      "breed": "Ongole",
+      "class_name": "ongole",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Ongole genetics contributed to several Brahman cattle lines.",
+        "The breed is admired for strength and disease resistance."
+      ]
+    },
+    "Pandharpuri": {
+      "species": "Buffalo",
+      "origin": "Maharashtra",
+      "milk_yield": "6-12 litres/day",
+      "description": "A dairy buffalo breed known for extremely long backward sword-shaped horns.",
+      "characteristics": [
+        "Extremely long backward horns",
+        "Dairy type",
+        "Good milk production"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Semi-arid Maharashtra",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ],
+      "animal": "Buffalo",
+      "breed": "Pandharpuri",
+      "class_name": "pandharpuri",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Pandharpuri horns can be remarkably long.",
+        "The breed is associated with the Solapur region."
+      ]
+    },
+    "Rathi": {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "6-12 litres/day",
+      "description": "A compact dairy breed from northwestern India, appreciated for steady milk yield under harsh climates.",
+      "characteristics": [
+        "Hardy",
+        "Efficient feeder",
+        "Suitable for dry zones",
+        "Brown patches"
+      ],
+      "average_weight": "280-420 kg",
+      "climate": "Arid and semi-arid zones",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ],
+      "animal": "Cow",
+      "breed": "Rathi",
+      "class_name": "rathi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Rathi cattle are adapted to Rajasthan's dry conditions.",
+        "They are efficient producers under low-input systems."
+      ]
+    },
+    "Red Sindhi": {
+      "species": "Cow",
+      "origin": "Sindh and western India",
+      "milk_yield": "8-15 litres/day",
+      "description": "A red dairy cattle breed valued for heat tolerance and regular milk production.",
+      "characteristics": [
+        "Red coat",
+        "Heat tolerant",
+        "Regular lactation",
+        "Easy to manage"
+      ],
+      "average_weight": "340-450 kg",
+      "climate": "Hot arid and semi-arid regions",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ],
+      "animal": "Cow",
+      "breed": "Red Sindhi",
+      "class_name": "red_sindhi",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Red Sindhi cattle adapt well outside India and Pakistan.",
+        "They are often selected for reliable lactation under heat stress."
+      ]
+    },
+    "Sahiwal": {
+      "species": "Cow",
+      "origin": "Punjab",
+      "milk_yield": "10-18 litres/day",
+      "description": "A high-yielding zebu dairy cattle breed known for reddish-brown coat and loose skin.",
+      "characteristics": [
+        "Reddish brown coat",
+        "Loose skin",
+        "Docile",
+        "High butterfat milk"
+      ],
+      "average_weight": "400-500 kg",
+      "climate": "Hot, humid, and irrigated plains",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ],
+      "animal": "Cow",
+      "breed": "Sahiwal",
+      "class_name": "sahiwal",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Sahiwal is one of the highest milk-yielding indigenous cattle breeds.",
+        "It is valued for tick resistance and heat tolerance."
+      ]
+    },
+    "Surti": {
+      "species": "Buffalo",
+      "origin": "Gujarat",
+      "milk_yield": "5-10 litres/day",
+      "description": "A medium-sized dairy buffalo breed often showing white markings and sickle-shaped horns.",
+      "characteristics": [
+        "White markings",
+        "Flat sickle horns",
+        "Rich milk",
+        "Efficient feeder"
+      ],
+      "average_weight": "400-550 kg",
+      "climate": "Humid to semi-arid western India",
+      "purpose": "Dairy",
+      "interesting_facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ],
+      "animal": "Buffalo",
+      "breed": "Surti",
+      "class_name": "surti",
+      "number_of_images": 15,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Surti buffalo milk is valued for fat content.",
+        "The breed is known for efficient feed conversion."
+      ]
+    },
+    "Tharparkar": {
+      "species": "Cow",
+      "origin": "Rajasthan",
+      "milk_yield": "8-14 litres/day",
+      "description": "A resilient cattle breed adapted to arid and semi-arid regions.",
+      "characteristics": [
+        "Drought tolerant",
+        "Light grey coat",
+        "Good milk yield",
+        "Arid-zone adapted"
+      ],
+      "average_weight": "380-500 kg",
+      "climate": "Arid and semi-arid desert margins",
+      "purpose": "Dairy and draught",
+      "interesting_facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ],
+      "animal": "Cow",
+      "breed": "Tharparkar",
+      "class_name": "tharparkar",
+      "number_of_images": 22,
+      "native_state": "India",
+      "scientific_name": "Bos indicus",
+      "facts": [
+        "Tharparkar is also known as White Sindhi.",
+        "It performs well where fodder and water are limited."
+      ]
+    },
+    "Toda": {
+      "species": "Buffalo",
+      "origin": "Nilgiri Hills",
+      "milk_yield": "3-7 litres/day",
+      "description": "A hill buffalo breed adapted to the Nilgiri region.",
+      "characteristics": [
+        "Hill adapted",
+        "Strong body",
+        "Distinctive horns"
+      ],
+      "average_weight": "380-550 kg",
+      "climate": "Cool hill climate",
+      "purpose": "Dairy and cultural utility",
+      "interesting_facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ],
+      "animal": "Buffalo",
+      "breed": "Toda",
+      "class_name": "toda",
+      "number_of_images": 18,
+      "native_state": "India",
+      "scientific_name": "Bubalus bubalis",
+      "facts": [
+        "Toda buffaloes are closely linked with Toda pastoral culture.",
+        "They are adapted to the Nilgiri hills."
+      ]
+    }
+  }
+}
